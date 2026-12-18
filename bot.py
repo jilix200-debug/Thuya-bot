@@ -14,9 +14,9 @@ from telethon.tl.types import ChatBannedRights
 # BOT CONFIGURATION
 # ==========================================
 
-API_ID = 37317250
-API_HASH = "84b5baebfa7b9e6192845a7517daab26"
-BOT_TOKEN = "YOUR_BOTFATHER_TOKEN_HERE"
+API_ID = 30622452
+API_HASH = "0731601de4e00df208ed51823bd70ead"
+BOT_TOKEN = "8215210952:AAE0MVOlPdSDO7GGw1Slu0ZjRreNDzQcKJc"
 OWNER_ID = 5761109431
 
 SESSION_NAME = "thuya_bot_session"
